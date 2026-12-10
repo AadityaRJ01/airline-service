@@ -915,3 +915,203 @@ com.netflix.discovery.shared.transport.TransportException: Cannot execute reques
 	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
 2026-12-10 19:11:26 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-12-10 23:36:31 INFO  c.a.auth.AuthServiceApplication - Starting AuthServiceApplication using Java 21.0.13.1 with PID 30464 (C:\Users\Dell\OneDrive\Desktop\Placement-Prep\AirlineMicroservice-main\AirlineMicroservice-main\auth-service\target\classes started by Dell in C:\Users\Dell\OneDrive\Desktop\Placement-Prep\AirlineMicroservice-main\AirlineMicroservice-main\auth-service)
+2026-12-10 23:36:31 DEBUG c.a.auth.AuthServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-12-10 23:36:31 INFO  c.a.auth.AuthServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-10 23:36:33 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-10 23:36:33 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 415 ms. Found 2 JPA repository interfaces.
+2026-12-10 23:36:33 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=a2c3bda4-d79e-31e5-a97a-7e37008b6cb0
+2026-12-10 23:36:34 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-12-10 23:36:34 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-10 23:36:34 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8543 (http)
+2026-12-10 23:36:34 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-10 23:36:34 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-12-10 23:36:34 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-10 23:36:34 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2561 ms
+2026-12-10 23:36:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-10 23:36:34 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:authdb user=SA
+2026-12-10 23:36:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-10 23:36:34 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:authdb'
+2026-12-10 23:36:34 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-10 23:36:34 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-10 23:36:35 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-10 23:36:35 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-10 23:36:35 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-10 23:36:36 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-10 23:36:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10 23:36:37 DEBUG c.a.a.security.jwt.AuthTokenFilter - Filter 'authenticationJwtTokenFilter' configured for use
+2026-12-10 23:36:37 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-10 23:36:38 INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@45c10678, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4ad57db1, org.springframework.security.web.context.SecurityContextHolderFilter@2bfe4df9, org.springframework.security.web.header.HeaderWriterFilter@2a728076, org.springframework.web.filter.CorsFilter@6e140753, org.springframework.security.web.authentication.logout.LogoutFilter@62ad5f35, com.airline.auth.security.jwt.AuthTokenFilter@72851503, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@121b7a95, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7aa62a90, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@53bc6492, org.springframework.security.web.session.SessionManagementFilter@1eaf4e77, org.springframework.security.web.access.ExceptionTranslationFilter@10efb806, org.springframework.security.web.access.intercept.AuthorizationFilter@569b3009]
+2026-12-10 23:36:39 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-12-10 23:36:39 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-10 23:36:39 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-12-10 23:36:40 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-12-10 23:36:40 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-12-10 23:36:41 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1796926001129 with initial instances count: 1
+2026-12-10 23:36:41 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application AUTH-SERVICE with eureka with status UP
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1796926001136, current=UP, previous=STARTING]
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_AUTH-SERVICE/10.20.0.246:auth-service:8543: registering service...
+2026-12-10 23:36:41 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8543 (http) with context path ''
+2026-12-10 23:36:41 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8543
+2026-12-10 23:36:41 INFO  c.a.auth.AuthServiceApplication - Started AuthServiceApplication in 9.756 seconds (process running for 10.165)
+2026-12-10 23:36:41 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_AUTH-SERVICE/10.20.0.246:auth-service:8543 - registration status: 204
+2026-12-10 23:39:31 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-10 23:39:31 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-10 23:39:31 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 188 ms
+2026-12-10 23:39:31 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/signup
+2026-12-10 23:39:31 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:39:31 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/signup
+2026-12-10 23:39:42 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/signin
+2026-12-10 23:39:42 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:39:42 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/signin
+2026-12-10 23:39:42 DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2026-12-10 23:41:40 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-10 23:46:40 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-12-10 23:47:39 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-consol
+2026-12-10 23:47:39 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:39 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:47:39 DEBUG o.s.security.web.FilterChainProxy - Securing GET /error
+2026-12-10 23:47:39 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:39 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:47:42 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console
+2026-12-10 23:47:42 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:42 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console
+2026-12-10 23:47:42 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/
+2026-12-10 23:47:42 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:42 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/stylesheet.css
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/stylesheet.css
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/login.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/login.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/background.gif
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/background.gif
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /favicon.ico
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:47:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /error
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:43 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:47:58 DEBUG o.s.security.web.FilterChainProxy - Securing POST /h2-console/login.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:58 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:58 DEBUG o.s.security.web.FilterChainProxy - Secured POST /h2-console/login.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/header.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/stylesheet.css
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/query.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tables.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/help.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/header.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/query.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/stylesheet.css
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tables.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/help.jsp?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_disconnect.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_line.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_disconnect.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_line.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_rollback.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_refresh.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_commit.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_commit.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_rollback.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_help.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_refresh.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_run_selected.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_stop.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_history.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_help.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/icon_run.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_run_selected.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_stop.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_history.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/icon_run.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree.js
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree.js
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_table.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_empty.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_minus.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_column.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_plus.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_database.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_column.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_table.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_minus.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_empty.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_plus.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_database.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_folder.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_users.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_info.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_folder.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_users.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_info.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_type.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_index_az.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_type.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_index_az.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_index.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_view.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_index.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/tree_user.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_view.gif
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/tree_user.gif
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /favicon.ico
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:47:59 DEBUG o.s.security.web.FilterChainProxy - Securing GET /error
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:47:59 DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-12-10 23:48:03 DEBUG o.s.security.web.FilterChainProxy - Securing POST /h2-console/query.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:48:03 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:48:03 DEBUG o.s.security.web.FilterChainProxy - Secured POST /h2-console/query.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:48:03 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/table.js
+2026-12-10 23:48:03 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:48:03 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/table.js
+2026-12-10 23:48:09 DEBUG o.s.security.web.FilterChainProxy - Securing POST /h2-console/query.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:48:09 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:48:09 DEBUG o.s.security.web.FilterChainProxy - Secured POST /h2-console/query.do?jsessionid=6fd8bb02e6f5d10152c5471960eb7c8b
+2026-12-10 23:48:09 DEBUG o.s.security.web.FilterChainProxy - Securing GET /h2-console/stylesheet.css
+2026-12-10 23:48:09 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-12-10 23:48:09 DEBUG o.s.security.web.FilterChainProxy - Secured GET /h2-console/stylesheet.css
