@@ -112,3 +112,66 @@
 2026-12-10 19:10:27 INFO  c.n.e.DefaultEurekaServerContext - Shut down
 2026-12-10 19:10:27 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
 2026-12-10 19:10:27 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-12-10 23:35:02 INFO  c.c.e.EurekaServiceApplication - Starting EurekaServiceApplication using Java 21.0.13.1 with PID 22024 (C:\Users\Dell\OneDrive\Desktop\Placement-Prep\AirlineMicroservice-main\AirlineMicroservice-main\eureka-service\target\classes started by Dell in C:\Users\Dell\OneDrive\Desktop\Placement-Prep\AirlineMicroservice-main\AirlineMicroservice-main\eureka-service)
+2026-12-10 23:35:02 INFO  c.c.e.EurekaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-10 23:35:03 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b1f97e1d-11d2-386a-9d45-550e3e0912d6
+2026-12-10 23:35:03 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8761 (http)
+2026-12-10 23:35:03 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-10 23:35:03 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-12-10 23:35:04 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-10 23:35:04 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1445 ms
+2026-12-10 23:35:04 INFO  c.n.d.p.DiscoveryJerseyProvider - Using JSON encoding codec LegacyJacksonJson
+2026-12-10 23:35:04 INFO  c.n.d.p.DiscoveryJerseyProvider - Using JSON decoding codec LegacyJacksonJson
+2026-12-10 23:35:05 INFO  c.n.d.p.DiscoveryJerseyProvider - Using XML encoding codec XStreamXml
+2026-12-10 23:35:05 INFO  c.n.d.p.DiscoveryJerseyProvider - Using XML decoding codec XStreamXml
+2026-12-10 23:35:05 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-10 23:35:05 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-12-10 23:35:05 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-12-10 23:35:05 INFO  c.netflix.discovery.DiscoveryClient - Client configured to neither register nor query for data.
+2026-12-10 23:35:05 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1796925905921 with initial instances count: 0
+2026-12-10 23:35:05 INFO  c.n.e.DefaultEurekaServerContext - Initializing ...
+2026-12-10 23:35:05 INFO  c.n.eureka.cluster.PeerEurekaNodes - Adding new peer nodes [http://localhost:8761/eureka/]
+2026-12-10 23:35:06 INFO  c.n.d.p.DiscoveryJerseyProvider - Using JSON encoding codec LegacyJacksonJson
+2026-12-10 23:35:06 INFO  c.n.d.p.DiscoveryJerseyProvider - Using JSON decoding codec LegacyJacksonJson
+2026-12-10 23:35:06 INFO  c.n.d.p.DiscoveryJerseyProvider - Using XML encoding codec XStreamXml
+2026-12-10 23:35:06 INFO  c.n.d.p.DiscoveryJerseyProvider - Using XML decoding codec XStreamXml
+2026-12-10 23:35:06 INFO  c.n.eureka.cluster.PeerEurekaNodes - Replica node URL:  http://localhost:8761/eureka/
+2026-12-10 23:35:06 INFO  c.n.e.r.AbstractInstanceRegistry - Finished initializing remote region registries. All known remote regions: []
+2026-12-10 23:35:06 INFO  c.n.e.DefaultEurekaServerContext - Initialized
+2026-12-10 23:35:06 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-12-10 23:35:06 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application EUREKA-SERVER with eureka with status UP
+2026-12-10 23:35:06 INFO  o.s.c.n.e.s.EurekaServerBootstrap - isAws returned false
+2026-12-10 23:35:06 INFO  o.s.c.n.e.s.EurekaServerBootstrap - Initialized server context
+2026-12-10 23:35:06 INFO  c.n.e.r.PeerAwareInstanceRegistryImpl - Got 1 instances from neighboring DS node
+2026-12-10 23:35:06 INFO  c.n.e.r.PeerAwareInstanceRegistryImpl - Renew threshold is: 1
+2026-12-10 23:35:06 INFO  c.n.e.r.PeerAwareInstanceRegistryImpl - Changing status to UP
+2026-12-10 23:35:06 INFO  o.s.c.n.e.s.EurekaServerInitializerConfiguration - Started Eureka Server
+2026-12-10 23:35:06 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8761 (http) with context path ''
+2026-12-10 23:35:06 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8761
+2026-12-10 23:35:06 INFO  c.c.e.EurekaServiceApplication - Started EurekaServiceApplication in 4.09 seconds (process running for 4.525)
+2026-12-10 23:36:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-12-10 23:36:21 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-10 23:36:21 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-10 23:36:21 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2026-12-10 23:36:21 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance API-GATEWAY/10.20.0.246:api-gateway:9090 with status UP (replication=false)
+2026-12-10 23:36:22 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance API-GATEWAY/10.20.0.246:api-gateway:9090 with status UP (replication=true)
+2026-12-10 23:36:41 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance AUTH-SERVICE/10.20.0.246:auth-service:8543 with status UP (replication=false)
+2026-12-10 23:36:41 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance AUTH-SERVICE/10.20.0.246:auth-service:8543 with status UP (replication=true)
+2026-12-10 23:36:49 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance FLIGHT-SERVICE/flight-service:90c850609d1a04cdcd7696523020b414 with status UP (replication=false)
+2026-12-10 23:36:49 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance FLIGHT-SERVICE/flight-service:90c850609d1a04cdcd7696523020b414 with status UP (replication=true)
+2026-12-10 23:37:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-12-10 23:37:08 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance EMAIL-SERVICE/10.20.0.246:email-service:8185 with status UP (replication=false)
+2026-12-10 23:37:09 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/booking-service:f5455aaab59979cd515ca15abd0346f0 with status UP (replication=false)
+2026-12-10 23:37:09 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance EMAIL-SERVICE/10.20.0.246:email-service:8185 with status UP (replication=true)
+2026-12-10 23:37:09 INFO  c.n.e.r.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/booking-service:f5455aaab59979cd515ca15abd0346f0 with status UP (replication=true)
+2026-12-10 23:38:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-12-10 23:39:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-12-10 23:40:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-12-10 23:41:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-12-10 23:42:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-12-10 23:43:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-12-10 23:44:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-12-10 23:45:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-12-10 23:46:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-12-10 23:47:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-12-10 23:48:06 INFO  c.n.e.r.AbstractInstanceRegistry - Running the evict task with compensationTime 5ms
